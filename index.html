@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Andrew WH | Grow into a manager people trust</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Andrew WH helps capable people get understood, get trusted with more, and bring others up with them. Masterclasses, coaching, talks and tools for engineers and new managers.">
+<link rel="canonical" href="https://andrewwh.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1b2a41">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrewwh.com/">
+<meta property="og:title" content="Andrew WH | Grow into a manager people trust">
+<meta property="og:description" content="Andrew WH helps capable people get understood, get trusted with more, and bring others up with them. Masterclasses, coaching, talks and tools for engineers and new managers.">
+<meta property="og:image" content="https://andrewwh.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0}
+svg{display:block}
+.w{width:min(1120px,100% - 48px);margin-inline:auto}
+header .w{display:flex;justify-content:space-between;align-items:center;height:88px}
+nav{display:flex;gap:32px}
+.burger{display:none}
+.burger i{display:block;width:26px;height:2px;background:currentColor;margin:7px 0}
+.sub{display:flex;max-width:500px}
+.sub input{flex:1;min-width:0;font:inherit;font-size:16px;padding:0 18px;height:56px}
+.sub button,.btn{font-family:Poppins;font-weight:500;font-size:16px;height:56px;padding:0 24px;border:0;display:inline-flex;align-items:center;white-space:nowrap}
+.photo{width:100%;height:100%}
+footer .w{display:flex;justify-content:space-between;padding-block:36px;gap:16px;flex-wrap:wrap}
+
+@media(max-width:800px){nav{display:none}
+.burger{display:block}
+header .w{height:68px}
+.sub{flex-direction:column;gap:10px;max-width:none}
+.sub input{flex:none;width:100%}
+.sub button{justify-content:center}
+}
+body{font:400 18px/1.7 Poppins,system-ui,sans-serif;color:#101114;background:#fff}
+
+:root{--c:#a63e14;--p:#f3f5f7;--m:#566579;--l:#dcdfe7}
+
+.logo{font-weight:600;font-size:21px}
+nav{font-size:15px}
+
+.hero{display:grid;grid-template-columns:1fr 400px;gap:88px;align-items:center;padding:56px 0 112px}
+h1{font-weight:600;font-size:60px;line-height:1.12;letter-spacing:-.025em;margin-bottom:28px}
+.hero p{margin-bottom:14px;max-width:34em}
+.hero .ph{height:500px;border-radius:8px;overflow:hidden}
+.sub{margin-top:28px}
+.sub input{border:1.5px solid #b9bfcc;border-right:0;border-radius:6px 0 0 6px}
+.sub button{background:var(--c);color:#fff;border-radius:0 6px 6px 0}
+.more{display:inline-block;margin-top:20px;color:var(--c);font-weight:500;text-decoration:underline;text-underline-offset:5px}
+
+.rail{display:grid;grid-template-columns:400px 1fr;gap:72px;padding:96px 0;border-top:1px solid var(--l)}
+h2{font-weight:600;font-size:38px;line-height:1.2;letter-spacing:-.02em}
+.rail p+p{margin-top:18px}
+.big{font-weight:500}
+
+.quote{background:var(--c);color:#fff;padding:104px 0}
+.quote h2{font-size:24px;font-weight:400;letter-spacing:0;margin-bottom:22px}
+.quote .q{font-weight:600;font-size:72px;line-height:1.1;letter-spacing:-.03em}
+
+.story{display:grid;grid-template-columns:1fr 1fr;gap:20px 72px;padding:88px 0 96px}
+.story .end{font-weight:600;font-size:26px;margin-top:18px;color:var(--c)}
+.story p+p{margin-top:18px}
+
+.steps{background:var(--p);padding:104px 0}
+.steps>.w>p{max-width:36em;margin-top:18px;color:var(--m)}
+.steps svg{width:100%;margin:56px 0 18px}
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.cols4 h3{font-weight:600;font-size:25px;margin-bottom:8px}
+.cols4 p{font-size:16px;line-height:1.6}
+.steps>.w>p.loop{margin-top:44px;font-weight:600;font-size:22px;color:var(--c)}
+
+.feat{display:grid;grid-template-columns:1fr 400px;gap:88px;padding:112px 0}
+.feat h2{font-size:48px;margin-bottom:24px}
+.feat p+p{margin-top:18px}
+.btn{background:var(--c);color:#fff;border-radius:6px;margin-top:32px}
+dl{border-top:2px solid #101114;align-self:center}
+dl div{display:grid;grid-template-columns:84px 1fr;padding:17px 0;border-bottom:1px solid var(--l);font-size:16px}
+dt{color:var(--m)}
+dd{margin:0;font-weight:500}
+
+.ways{padding:104px 0;border-top:1px solid var(--l)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:52px}
+.way{border-top:3px solid var(--c);padding-top:24px;display:flex;flex-direction:column}
+.way h3{font-size:25px;font-weight:600}
+.way>p{color:var(--m);font-size:16px;margin-bottom:22px}
+.way li{padding:14px 0;border-top:1px solid var(--l);font-size:16px;line-height:1.5}
+.way li b{font-weight:600;display:block}
+.way .more{margin-top:auto;padding-top:20px;font-size:16px}
+
+.talk{padding:24px 0;border-top:1px solid var(--l)}
+.talk h3{font-weight:600;font-size:21px;margin-bottom:4px}
+.talk p{font-size:16px;color:var(--m);margin:0!important}
+.talks{margin-top:36px}
+
+.rail .ph{height:470px;border-radius:8px;overflow:hidden;margin-top:36px}
+b{font-weight:600}
+
+.close{background:var(--p);padding:104px 0}
+.close h2{font-size:48px;margin-bottom:12px}
+footer{background:var(--p);font-size:15px;color:var(--m)}
+footer .w{border-top:1px solid var(--l)}
+
+@media(max-width:800px){body{font-size:17px}
+.hero,.rail,.story,.feat,.cols4,.cols3{grid-template-columns:1fr;gap:32px}
+.hero{padding:28px 0 64px}
+h1{font-size:40px}
+.hero .ph{height:430px}
+.sub input{border:1.5px solid #b9bfcc;border-radius:6px}
+.sub button{border-radius:6px}
+.quote .q{font-size:42px}
+h2,.feat h2,.close h2{font-size:32px}
+.rail,.ways,.steps,.quote,.close{padding:64px 0}
+.steps svg{display:none}
+.cols4{margin-top:36px}
+}
+
+body{color:#1b2a41}
+.sub button,.btn{background:#e2733a;color:#1b2a41;font-weight:600}
+dl{border-color:#1b2a41}
+.way{border-top-color:#e2733a}
+
+.hero{display:block;padding:64px 0 104px}
+.hero h1{font-size:84px;line-height:1.05;letter-spacing:-.035em;margin-bottom:52px;max-width:11em}
+.hg{display:grid;grid-template-columns:1fr 400px;gap:88px;align-items:start}
+.hg .hi{display:flex;gap:18px;align-items:center;margin-bottom:14px}
+.hg .hi p{margin:0}
+.face{flex:none;width:72px;height:72px;border-radius:50%;overflow:hidden}
+
+.doors{border-top:2px solid #1b2a41}
+.doors a{display:block;padding:20px 0;border-bottom:1px solid var(--l)}
+.doors b{display:block;font-size:20px}
+.doors span{font-size:16px;color:var(--m)}
+
+.quote{background:#1b2a41;padding:96px 0}
+.build{display:grid;grid-template-columns:400px 1fr;gap:72px}
+.build p+p{margin-top:18px}
+.ways .cols3{margin-top:72px}
+.ways{padding-bottom:96px}
+
+.feat{border-top:0}
+.rail .ph{height:440px}
+
+@media(max-width:800px){.hero{padding:28px 0 64px}
+.hero h1{font-size:44px;margin-bottom:28px}
+.hg,.build{grid-template-columns:1fr;gap:36px}
+.quote{padding:64px 0}
+}
+.talk{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+.talk .more{margin:2px 0 0;font-size:16px}
+
+.did{border-top:2px solid #1b2a41;margin:28px 0 30px}
+.did div{grid-template-columns:230px 1fr;padding:13px 0}
+.did dt{color:#1b2a41;font-weight:600}
+.did dd{font-weight:400;color:var(--m)}
+
+@media(max-width:800px){.talk{grid-template-columns:1fr;gap:10px}
+.did div{grid-template-columns:1fr}
+}
+
+:root{color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:#fff;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.face{width:88px;height:88px}
+.face img{object-position:50% 50%}
+.rail .ph{height:auto;aspect-ratio:900/1024;max-width:400px}
+
+a:focus-visible,button:focus-visible{outline:3px solid #a63e14;outline-offset:3px}
+nav a:hover,.doors a:hover b,.way li a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn:hover{background:#ea8451}
+.way li a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#e2733a}
+
+.hero h1{max-width:13em;font-size:76px}
+.q2{font-weight:600;color:#a63e14;margin-bottom:8px}
+.hero .go{display:flex;align-items:center;gap:28px;margin-top:30px;flex-wrap:wrap}
+.hero .go .btn,.hero .go .more{margin-top:0}
+.addr{margin-top:20px}
+.addr a{text-decoration:underline;text-underline-offset:4px}
+
+.menu{display:none;font:600 16px Poppins,sans-serif;color:inherit;background:none;border:1.5px solid #1b2a41;border-radius:6px;min-height:44px;padding:0 16px}
+
+@media(max-width:800px){.hero h1{font-size:42px}
+.menu{display:block}
+header{position:relative}
+nav.open{display:grid;gap:0;position:absolute;z-index:2;left:0;right:0;top:68px;background:#fff;border-block:1px solid var(--l);padding:8px 24px 16px;font-size:18px}
+nav.open a{padding:11px 0}
+.doors a{padding:16px 0}
+}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+}
+.steps .rc{margin-top:28px}h1 br,h2 br,.q br{display:block;content:"";margin-top:.2em}</style>
+</head>
+<body>
+
+<header id="top"><div class="w"><a class="logo" href="#top">Andrew WH</a><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="#think">How I think</a><a href="#work">Work with me</a><a href="teams.html">For teams</a><a href="#speaking">Speaking</a><a href="#about">About</a><a href="https://www.thegreatmanager.com" target="_blank" rel="noopener">Newsletter</a></nav></div></header>
+
+<div class="w hero"><h1>You’re good at the work<br>Now grow into a manager people trust</h1><div class="hg"><div><div class="hi"><div class="face"><img src="andrew-small.jpg" width="88" height="88" alt="Andrew WH"></div><p>Hi, I’m Andrew. I started as an engineer and went on to lead businesses across Asia Pacific.</p></div><p>I help capable people get understood, get trusted with more, and bring others up with them.</p><p>I also write The Great Manager, a free newsletter that takes one real management problem at a time.</p><p class="go"><a class="btn" href="https://www.thegreatmanager.com" target="_blank" rel="noopener">Get the newsletter</a><a class="more" href="#work">See how I can help</a></p></div><div class="doors"><a href="#own"><b>On your own</b><span>Tools you can start today</span></a><a href="#me"><b>With me</b><span>Live sessions, small group or one to one</span></a><a href="#team"><b>With your team</b><span>In-house programmes and talks</span></a></div></div></div>
+
+<div class="w rail"><h2>Great managers build great managers</h2><div><p>Business is about people, and people push the business forward.</p><p>When a manager is sincere about building people, those people grow. Some of them become managers, and they do the same for others. One great manager can start a cycle that carries on long after they’ve moved on.</p><p>I believe anyone can grow into that manager.</p></div></div>
+
+<section class="quote"><div class="w"><h2>My boss gave me two sentences</h2><p class="q">“You’re promoted<br>Work as a team”</p></div></section>
+
+<div class="w story"><div><p>About twenty years ago, I was brought in to help a branch that was six to seven months behind on its target for the year. The car tax rules had just changed, and stock was a problem.</p><p>But the real problem was trust. The team had stopped believing in the way they were managed.</p><p>So I started there. I spoke directly with the sales team and the admin team, and earned that trust one conversation at a time.</p><p>We finished the year on target. And for one month, we were the only branch in the whole country to hit its number.</p></div><div><p>Every branch faced the same market. We had learned to trust each other.</p><p>People came first. Then came the tools that turned good intentions into results. A great manager needs both.</p><p>My boss’s two sentences were right. They just left out how.</p><p class="end">The how is what I teach</p></div></div>
+
+<section class="steps" id="think"><div class="w"><h2>Grow · Strategise · Clarify · Lead</h2><p>You were promoted for doing the work well. Now you’re judged on how well other people do theirs. These four steps take you through that change.</p><svg viewBox="0 0 1120 130" fill="none" aria-hidden="true"><path d="M8 112 H1040 Q1096 112 1096 56 V9" stroke="#e2733a" stroke-width="4"/><path d="M1078 28 L1096 8 L1114 28" stroke="#e2733a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="112" r="7" fill="#e2733a"/><circle cx="296" cy="112" r="9" fill="#e2733a"/><circle cx="584" cy="112" r="11" fill="#e2733a"/><circle cx="872" cy="112" r="13" fill="#e2733a"/></svg><div class="cols4"><div><h3>Grow</h3><p class="q2">“What do I need to learn now?”</p><p>You never stop. Build your skills, and build yourself along with them.</p></div><div><h3>Strategise</h3><p class="q2">“What should we work on first?”</p><p>Know your goal, and bring it into your everyday work. Strategy is part of every job, including yours.</p></div><div><h3>Clarify</h3><p class="q2">“Why don’t people see what I mean?”</p><p>Make it clear enough that people understand you, believe you and act.</p></div><div><h3>Lead</h3><p class="q2">“How do I help others do their best?”</p><p>Now it reaches beyond you. Build yourself, your company and your community.</p></div></div><p class="loop">Then someone you lead begins to grow</p><a class="more rc" href="readiness-check.html">Not sure where to start? Take the readiness check</a></div></section>
+
+<div class="w feat" id="masterclass"><div><h2>Explain It So They Say Yes</h2><p>You did the work and the data is solid, yet your recommendation is still waiting. Bring it along, and leave with it rewritten so a manager or client can say yes.</p><p>I’m starting with engineers because I was one. Moving from technical to commercial work is a turn I know well.</p><a class="btn" href="explain-it.html#join">Join the waiting list</a></div><dl><div><dt>For</dt><dd>Engineers and technical people</dd></div><div><dt>When</dt><dd>One evening, date to be confirmed</dd></div><div><dt>Where</dt><dd>Klang Valley, dinner included</dd></div><div><dt>Seats</dt><dd>25</dd></div></dl></div>
+
+<div class="w ways" id="work"><div class="build"><h2>Turn what you read into how you succeed</h2><div><p>The books were always there. But unless you could join a masterclass, there was no one to explain them, and I couldn’t find tools that helped you act on them.</p><p>So I built the tools. The masterclass is where you practise them with other people.</p></div></div><div class="cols3">
+<div class="way" id="own"><h3>On your own</h3><p>Tools you can start today.</p><ul><li><b><a href="next-turn-journal.html">Next Turn Journal</a></b><span>When life changes and you want to choose what’s next</span></li><li><b><a href="war-map.html">WAR Map</a></b><span>When you want your work to have a direction</span></li><li><b><a href="https://www.thegreatmanager.com" target="_blank" rel="noopener">The Great Manager</a></b><span>Free, when you’ve just started leading people</span></li></ul><a class="more" href="next-turn-journal.html">See the journal</a></div>
+<div class="way" id="me"><h3>With me</h3><p>Live sessions, in a small group or one to one.</p><ul><li><b><a href="explain-it.html">Masterclasses</a></b><span>One skill, one evening, your own work</span></li><li><b><a href="coaching.html">Next Turn Coaching</a></b><span>Six weeks on one real decision</span></li></ul><a class="more" href="explain-it.html">See what’s coming up</a></div>
+<div class="way" id="team"><h3>With your team</h3><p>In-house programmes and talks.</p><ul><li><b>Engineers</b><span>Explain technical work and win decisions</span></li><li><b>New managers</b><span>Set direction, delegate and keep good people</span></li><li><b>Customer-facing teams</b><span>The <a href="https://www.thecxguide.com" target="_blank" rel="noopener">G.U.I.D.E</a> customer experience framework</span></li><li><b>Senior professionals</b><span>Speak from Strength, a two-day public speaking programme</span></li></ul><a class="more" href="teams.html">See programmes for teams</a></div></div></div>
+
+<div class="w rail" id="speaking"><div><h2>Every talk leaves a tool behind</h2><a class="btn" href="mailto:andrewwh@fountaincove.co?subject=Speaking%20invitation">Check my dates</a></div><div><p>I speak to engineers, managers and commercial teams about the step from doing the work to leading it. Each talk comes from my own career and gives your people one tool to keep.</p><div class="talks">
+<div class="talk"><div><h3>Explain It So They Say Yes</h3><p>For engineers and technical teams</p><p>They leave with the three-line Yes Brief</p></div><a class="more" href="explain-it.html">See the masterclass</a></div>
+<div class="talk"><div><h3>“Be More Strategic” Is Not Advice</h3><p>For managers and team leads</p><p>They leave with a first strategy on one page</p></div><a class="more" href="war-map.html">See WAR Map</a></div>
+<div class="talk"><div><h3>You’re Promoted, Now What?</h3><p>For new managers, and people about to be promoted</p><p>They leave with their own Manager Readiness result</p></div><a class="more" href="readiness-check.html">Take the readiness check</a></div></div></div></div>
+
+<div class="w rail" id="about"><div><h2>People built me<br>Now I help build others</h2><div class="ph"><img src="andrew.jpg" width="900" height="1024" alt="Andrew WH at his desk, in a charcoal jacket" loading="lazy"></div></div><div><p>I began as an R&amp;D engineer in Singapore, then became a software engineer at PwC. After that I left what I knew for business roles in cars, trucks and forklifts, with Toyota, Daihatsu, Hino and Hyster-Yale.</p><p>I went on to become Country Manager for Renault Asia Pacific, then Deputy General Manager for Mercedes-Benz Trucks and FUSO at Hap Seng Trucks.</p><p>Those jobs taught me what decides an automotive business, long before the first sale. It starts with the right product for each market, because what sells in one country may fail in the next.</p><p>Then come the regulations. Rules on safety, emissions and tax decide what you can bring in, when you can launch it and what it will cost. Homologation is how you prove a model meets them, so regulation shapes the business from the first day of the plan.</p><p>Marketing is where the transformation happens. It takes a machine built from steel and parts, and turns it into something people work hard for and feel proud to own. People pay a lot of money for that feeling, and good marketing is what earns it.</p><p><b>The challenge:</b> what worked in one job never worked the same way in the next. I brought what I knew, and let each new place reshape it.</p><p>Much of that meant talking to people who were better than me at what they did. I had to ask clear questions, explain myself simply and earn their trust. Communication was the first skill I had to build, and it’s why my first masterclass teaches it.</p><p><b>The change:</b> I came out of each move able to do more, and less afraid of starting again. That’s what I want to pass on to you.</p><a class="more" href="https://www.linkedin.com/in/yongweihong" target="_blank" rel="noopener">See my full career on LinkedIn</a></div></div>
+
+<section class="close"><div class="w"><h2>Where do you want to grow next?</h2><p>Tell me, and I’ll point you to the right place to start.</p><a class="btn" href="mailto:andrewwh@fountaincove.co?subject=Hello%20Andrew">Send me a message</a><p class="addr">Or write to <a href="mailto:andrewwh@fountaincove.co">andrewwh@fountaincove.co</a></p></div></section>
+
+<footer><div class="w"><span>Andrew WH</span><span>Grow · Strategise · Clarify · Lead</span></div></footer>
+<script>
+const m=document.querySelector('.menu'),n=document.getElementById('nav');
+const set=o=>{n.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'};
+m.addEventListener('click',()=>set(!n.classList.contains('open')));
+n.addEventListener('click',()=>set(false));
+</script>
+</body>
+</html>
